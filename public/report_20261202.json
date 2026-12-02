@@ -1,0 +1,1793 @@
+{
+  "collected": {
+    "collected_at": "2026-12-02T17:14:56.644231+00:00",
+    "stock_data": {
+      "AAPL": {
+        "ticker": "AAPL",
+        "price": 350.95,
+        "prev_close": 351.19,
+        "change_pct": -0.07,
+        "market_cap_raw": 5100069715968.0,
+        "market_cap": "$5.10T",
+        "pe_ratio": 39.38833,
+        "forward_pe": 33.193886,
+        "revenue": 478833999872.0,
+        "eps": 8.91,
+        "week_52_high": 360.83,
+        "week_52_low": 243.42,
+        "analyst_target": 347.35843,
+        "recommendation": "buy",
+        "sector": "Technology",
+        "company_name": "Apple Inc.",
+        "collected_at": "2026-12-02T17:14:38.605546+00:00"
+      },
+      "MSFT": {
+        "ticker": "MSFT",
+        "price": 472.36,
+        "prev_close": 475.46,
+        "change_pct": -0.65,
+        "market_cap_raw": 3508060028928.0,
+        "market_cap": "$3.51T",
+        "pe_ratio": 24.655012,
+        "forward_pe": 19.497843,
+        "revenue": 346444988416.0,
+        "eps": 19.16,
+        "week_52_high": 559.15,
+        "week_52_low": 349.2,
+        "analyst_target": 636.17645,
+        "recommendation": "strong_buy",
+        "sector": "Technology",
+        "company_name": "Microsoft Corporation",
+        "collected_at": "2026-12-02T17:14:39.216963+00:00"
+      },
+      "GOOGL": {
+        "ticker": "GOOGL",
+        "price": 292.63,
+        "prev_close": 299.975,
+        "change_pct": -2.45,
+        "market_cap_raw": 3597593214976.0,
+        "market_cap": "$3.60T",
+        "pe_ratio": 15.28094,
+        "forward_pe": 19.12942,
+        "revenue": 471097999360.0,
+        "eps": 19.15,
+        "week_52_high": 408.61,
+        "week_52_low": 262.73,
+        "analyst_target": 394.33185,
+        "recommendation": "strong_buy",
+        "sector": "Communication Services",
+        "company_name": "Alphabet Inc.",
+        "collected_at": "2026-12-02T17:14:39.842547+00:00"
+      },
+      "AMZN": {
+        "ticker": "AMZN",
+        "price": 261.99,
+        "prev_close": 262.48,
+        "change_pct": -0.19,
+        "market_cap_raw": 2832933847040.0,
+        "market_cap": "$2.83T",
+        "pe_ratio": 21.179466,
+        "forward_pe": 23.978407,
+        "revenue": 797455024128.0,
+        "eps": 12.37,
+        "week_52_high": 287.2,
+        "week_52_low": 196.0,
+        "analyst_target": 326.49863,
+        "recommendation": "strong_buy",
+        "sector": "Consumer Cyclical",
+        "company_name": "Amazon.com, Inc.",
+        "collected_at": "2026-12-02T17:14:40.460900+00:00"
+      },
+      "NVDA": {
+        "ticker": "NVDA",
+        "price": 151.605,
+        "prev_close": 156.42,
+        "change_pct": -3.08,
+        "market_cap_raw": 3660805832704.0,
+        "market_cap": "$3.66T",
+        "pe_ratio": 15.858262,
+        "forward_pe": 9.129927,
+        "revenue": 361808003072.0,
+        "eps": 9.56,
+        "week_52_high": 243.37,
+        "week_52_low": 124.5,
+        "analyst_target": 239.10759,
+        "recommendation": "buy",
+        "sector": "Technology",
+        "company_name": "NVIDIA Corporation",
+        "collected_at": "2026-12-02T17:14:41.082195+00:00"
+      },
+      "META": {
+        "ticker": "META",
+        "price": 644.42,
+        "prev_close": 647.97,
+        "change_pct": -0.55,
+        "market_cap_raw": 1647292841984.0,
+        "market_cap": "$1.65T",
+        "pe_ratio": 21.26097,
+        "forward_pe": 18.123077,
+        "revenue": 241605001216.0,
+        "eps": 30.31,
+        "week_52_high": 779.82,
+        "week_52_low": 520.26,
+        "analyst_target": 844.2607,
+        "recommendation": "strong_buy",
+        "sector": "Communication Services",
+        "company_name": "Meta Platforms, Inc.",
+        "collected_at": "2026-12-02T17:14:41.709812+00:00"
+      },
+      "TSLA": {
+        "ticker": "TSLA",
+        "price": 422.3,
+        "prev_close": 424.46,
+        "change_pct": -0.51,
+        "market_cap_raw": 1669091688448.0,
+        "market_cap": "$1.67T",
+        "pe_ratio": 464.02197,
+        "forward_pe": 195.56137,
+        "revenue": 103569997824.0,
+        "eps": 0.91,
+        "week_52_high": 498.83,
+        "week_52_low": 297.38,
+        "analyst_target": 421.97684,
+        "recommendation": "buy",
+        "sector": "Consumer Cyclical",
+        "company_name": "Tesla, Inc.",
+        "collected_at": "2026-12-02T17:14:42.318145+00:00"
+      }
+    },
+    "news": [
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+        "summary": "Commerce Secretary Howard Lutnick will face questions on his handling of intelligence relating to Nivida CEO Jensen Huang and the chipmaker's ties to Megaspeed.",
+        "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+        "published": "2026-12-02T17:07:07+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+        "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+        "published": "2026-12-02T17:04:56+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+        "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+        "published": "2026-12-02T16:56:56+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Investing world mourns the loss of Warren Buffett",
+        "summary": "The legendary investor's market philosophy continues to influence traders worldwide.",
+        "link": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html",
+        "published": "2026-12-02T11:22:25+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "published": "2026-12-02T14:53:41+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+        "summary": "Ukrainian American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+        "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+        "published": "2026-12-02T12:06:01+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+        "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
+        "link": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+        "published": "2026-12-02T00:42:10+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+        "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+        "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+        "published": "2026-12-02T04:20:11+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+        "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+        "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "published": "2026-12-01T23:04:20+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+        "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+        "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+        "published": "2026-12-01T21:33:05+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+        "summary": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
+        "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+        "published": "2026-12-01T22:08:58+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+        "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+        "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+        "published": "2026-12-01T23:53:46+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+        "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+        "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "published": "2026-12-01T17:45:01+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+        "summary": "Meta says the Muse Charm device will cost $299 and come bundled with a Verizon 5G wireless plan.",
+        "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+        "published": "2026-12-01T19:11:39+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+        "summary": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+        "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+        "published": "2026-12-01T18:37:32+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+        "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+        "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+        "published": "2026-12-02T04:12:42+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "China restricts exports of humanoid robots — and underlying tech",
+        "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+        "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+        "published": "2026-12-02T13:11:42+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+        "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+        "published": "2026-12-02T13:08:02+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Amazon, Meta, Elon Musk’s xAI Face Lawsuits Over Data Center Noise Issues",
+        "summary": "<p>Data center opponents say AI boom sounds like leaf blowers, jet engines and vibrations that rattle eardrums. Now they’re suing.</p>",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues",
+        "published": "2026-12-02T16:30:58+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Nvidia CEO Makes Surprise Cameo at GTC Expo After Testimony",
+        "summary": "Nvidia Corp.’s Jensen Huang unexpectedly turned up at the company’s annual GTC expo in Washington on Wednesday and took the stage, less than a day after being questioned for more than 11 hours by US lawmakers over his extramarital affairs and the smuggling of chips into China.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event",
+        "published": "2026-12-02T15:38:05+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Google Invests $17 Billion in Georgia Data Center Campus",
+        "summary": "Alphabet Inc.’s Google plans to invest $17 billion in a new data center campus in Georgia, expanding its footprint in the state as technology companies pour billions into infrastructure to support artificial intelligence.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+        "published": "2026-12-02T16:40:29+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion",
+        "summary": "CoreWeave Inc. has accelerated the deadline for its $4.3 billion loan sale after receiving orders about twice the deal’s size, underscoring the junk-rated firm’s ability to keep raising funds for its AI buildout even as investors worry about its debt load.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/coreweave-speeds-4-3-billion-loan-sale-as-orders-top-8-billion",
+        "published": "2026-12-02T16:57:11+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Duffy Says More Oversight of L3Harris Needed After FAA Outage",
+        "summary": "The US Federal Aviation Administration needs to improve its supervision of contractors like L3Harris Technologies Inc. after an equipment failure that prompted a nationwide grounding of flights last month, Transportation Secretary Sean Duffy told senators.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/duffy-says-more-oversight-of-l3harris-needed-after-faa-outage",
+        "published": "2026-12-02T16:50:41+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Investor Concern Over Tapering of AI Trade",
+        "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged under oath that his company’s highly prized AI chips were diverted into China, effectively reversing years of denials that such breaches had occurred. Bloomberg Odd Lots hosts Tracy Alloway and Joe Weisenthal discuss concerns surrounding the AI trade and Nvidia. (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
+        "published": "2026-12-02T16:43:59+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Nvidia Is Still a Market Risk, Academy's Tchir Says",
+        "summary": "Peter Tchir, head of macro strategy at Academy Securities, says Nvidia is still a market risk and goes beyond political theater during an interview on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-is-still-a-market-risk-academy-s-tchir-says-video",
+        "published": "2026-12-02T16:22:19+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+        "summary": "Jeff Dean, the former chief scientist at Alphabet Inc.’s Google, said his new startup, Discovery Loop, has raised $1.2 billion in funding — marking one of the largest seed rounds ever.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+        "published": "2026-12-02T15:24:36+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Five Signs a Bubble Is Ready to Burst",
+        "summary": "How do you know if the AI bubble is going to burst? There are five key factors to look out for, Bloomberg Opinion columnist John Authers says. (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
+        "published": "2026-12-01T22:16:14+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Bitcoin Struggles at $60,000 as Stock Market Gains Bypass Crypto",
+        "summary": "Bitcoin struggled to hold above $60,000 on Wednesday, missing out on this week’s gains in stocks as crypto traders braced for further losses well into next year.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
+        "published": "2026-12-02T11:03:10+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Jensen Huang at Nvidia GTC: Live Updates on CEO Speech, NVDA Stock",
+        "summary": "",
+        "link": "https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates",
+        "published": "2026-12-02T15:46:43+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Current Encryption Technology is Still Safe, But AI is Coming",
+        "summary": "Anthropic’s new research epitomizes longstanding concerns.",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/current-encryption-technology-is-still-safe-but-ai-is-coming",
+        "published": "2026-12-02T15:16:11+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Vistra, Diamondback Plan $2.3 Billion Data Center in West Texas",
+        "summary": "Vistra Corp. and Diamondback Energy Inc. plan to build a $2.3 billion power and data center complex in West Texas that will make use of the region’s ample natural gas supply.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/vistra-diamondback-plan-2-3-billion-data-center-in-west-texas",
+        "published": "2026-12-02T15:00:05+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Lawmakers Start Grilling Nvidia’s Top Lawyer Over Compliance",
+        "summary": "Nvidia Corp. General Counsel Tim Teter entered a closed-door briefing with US House lawmakers who are demanding answers about the chipmaker’s compliance with export controls, a day after the chipmaker’s CEO Jensen Huang acknowledged that the some of the company’s chips had been diverted to China.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+        "published": "2026-12-02T13:47:59+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
+        "summary": "OpenAI is making its always-on artificial intelligence agent, Dots, available to more ChatGPT users in an attempt to claim a bigger part of the fast-growing market for proactive, AI-powered digital assistants.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+        "published": "2026-12-02T14:30:17+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Spain Data Center Rules Put €67 Billion at Risk, WoodMac Says",
+        "summary": "Spain’s plan to force data centers increase their renewable power consumption would put at risk €67 billion ($72.8 billion) of investment in the country, according to Wood Mackenzie Ltd.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/spain-data-center-rules-put-67-billion-at-risk-woodmac-says",
+        "published": "2026-12-02T14:24:25+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Anthropic Expands AWS Partnership With New AI Tools",
+        "summary": "Anthropic Chief Commercial Officer Paul Smith discusses the company's expanding partnership with AWS, including new tools for managing AI agents and bringing Claude models into customers' own data centers. He speaks with Bloomberg's Tyler Kendal at AWS re:Invent about the offerings aim to accelerate enterprise AI adoption while addressing growing concerns around security, data privacy and trust. (...",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
+        "published": "2026-12-02T14:06:52+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "EDP Eyes European Growth But Warns About Grid Bottleneck Threat",
+        "summary": "EDP SA is looking to expand its renewable-energy business across Europe to tap the artificial intelligence boom, but sees grid bottlenecks threatening the development of power projects needed to meet that demand.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/edp-eyes-european-growth-but-warns-about-grid-bottleneck-threat",
+        "published": "2026-12-02T13:24:59+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "TD Securities Warns of AI Growth Shock Impacting Dollar",
+        "summary": "“It is enticing to stay long dollars,” says Jayati Bharadwaj, head of FX strategy at TD Securities, but she warns of the risks to the currency from a potential AI growth shock in the back half of 2027. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-02/td-securities-warns-of-ai-growth-shock-impacting-dollar-video",
+        "published": "2026-12-02T13:19:12+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Uber, Hyundai-Backed Motional Remove Safety Drivers from Las Vegas Robotaxis",
+        "summary": "Uber Technologies Inc. and Hyundai Motor Co.-backed Motional are removing human supervisors from the robotaxis they operate in Las Vegas in favor of a driverless experience, a milestone that helps them catch up with Waymo.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-02/uber-hyundai-backed-motional-remove-safety-drivers-from-las-vegas-robotaxis",
+        "published": "2026-12-02T13:00:01+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+        "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "published": "2026-12-02T17:02:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+        "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+        "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+        "published": "2026-12-02T17:00:02+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "published": "2026-12-02T16:55:23+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+        "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "published": "2026-12-02T16:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "summary": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+        "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+        "published": "2026-12-02T14:50:26+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+        "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "published": "2026-12-02T14:35:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "published": "2026-12-02T14:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+        "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+        "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "published": "2026-12-02T13:01:50+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+        "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+        "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "published": "2026-12-02T13:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+        "link": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+        "published": "2026-12-02T13:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Motional goes driverless in Las Vegas",
+        "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+        "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "published": "2026-12-02T13:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+        "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+        "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+        "published": "2026-12-02T07:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "published": "2026-12-01T23:45:58+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+        "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "published": "2026-12-01T23:25:16+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+        "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+        "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+        "published": "2026-12-01T23:00:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "published": "2026-12-01T21:31:12+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+        "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "published": "2026-12-01T21:21:29+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "There’s a lot of open-source robotics data all of a sudden",
+        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+        "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "published": "2026-12-01T20:50:04+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+        "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+        "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+        "published": "2026-12-01T20:16:23+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Meta’s Muse Charm is officially on sale",
+        "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+        "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "published": "2026-12-01T20:11:18+00:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+        "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "published": "2026-12-02T11:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "The latest iPads deals have erased their price increases",
+        "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon [&#8230;]",
+        "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+        "published": "2026-12-02T10:55:28-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+        "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in [&#8230;]",
+        "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+        "published": "2026-12-02T10:40:16-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+        "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linux distro meeting the requirements it previously laid out will be compatible with Fortnite on Linux [&#8230;]",
+        "link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+        "published": "2026-12-02T10:38:48-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "The tech that defined 2026, according to Verge Staff",
+        "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the year has been hard [&#8230;]",
+        "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+        "published": "2026-12-02T10:30:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "published": "2026-12-02T09:30:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "The Kindle Scribe will clean up your handwriting with a new update",
+        "summary": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, note-taking upgrades that will appeal to those with sloppy handwriting, and new annotation tools. The over-the-air update will start rolling out today. The Scribe's redesigned navigation experience adds a new [&#8230;]",
+        "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+        "published": "2026-12-02T09:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+        "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. You can check your Wrapped [&#8230;]",
+        "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+        "published": "2026-12-02T08:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Lego will soon let you buy a single Smart Brick for $30",
+        "summary": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range that isn't part of its Star Wars and Pok&#233;mon partnerships. Spare Smart Bricks will cost $29.99 [&#8230;]",
+        "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
+        "published": "2026-12-02T07:44:16-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+        "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+        "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+        "published": "2026-12-02T07:27:57-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Hewlett Packard: A Healthy Growth Outlook But The Stock Is Fairly Priced (Rating Downgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974065-hewlett-packard-a-healthy-growth-outlook-but-the-stock-is-fairly-priced-downgrade?source=feed_all_articles",
+        "published": "2026-12-02T12:06:43-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Kering SA (PPRUY) Analyst/Investor Day - Slideshow",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974094-kering-sa-ppruy-analyst-investor-day-slideshow?source=feed_all_articles",
+        "published": "2026-12-02T12:03:42-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "The Fed's $99 Billion Warning: Something Is Breaking",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974064-the-feds-99-billion-warning-something-is-breaking?source=feed_all_articles",
+        "published": "2026-12-02T12:03:02-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "VinFast Auto Q3: Losses Piling Up",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974063-vinfast-auto-q3-losses-piling-up?source=feed_all_articles",
+        "published": "2026-12-02T11:57:22-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "CrowdStrike Holdings, Inc. (CRWD) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974054-crowdstrike-holdings-inc-crwd-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_all_articles",
+        "published": "2026-12-02T11:56:40-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Madrigal Pharmaceuticals, Inc. (MDGL) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974017-madrigal-pharmaceuticals-inc-mdgl-presents-at-piper-sandler-38th-annual-healthcare-conference?source=feed_all_articles",
+        "published": "2026-12-02T11:56:39-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "General Motors Company (GM) Presents at UBS Global Industrials and Transportation Conference 2026 Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974031-general-motors-company-gm-presents-at-ubs-global-industrials-and-transportation-conference?source=feed_all_articles",
+        "published": "2026-12-02T11:46:41-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Amylyx Pharmaceuticals, Inc. (AMLX) Presents at Citi Annual Global Healthcare Conference 2026 Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974040-amylyx-pharmaceuticals-inc-amlx-presents-at-citi-annual-global-healthcare-conference-2026?source=feed_all_articles",
+        "published": "2026-12-02T11:46:37-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Waterdrop: Buying Growth Is Getting Expensive",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974045-waterdrop-buying-growth-is-getting-expensive?source=feed_all_articles",
+        "published": "2026-12-02T11:39:43-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "AbbVie Inc. (ABBV) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974019-abbvie-inc-abbv-presents-at-piper-sandler-38th-annual-healthcare-conference-transcript?source=feed_all_articles",
+        "published": "2026-12-02T11:36:40-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "The Procter & Gamble Company (PG) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974021-the-procter-and-gamble-company-pg-presents-at-morgan-stanley-global-consumer-and-retail?source=feed_all_articles",
+        "published": "2026-12-02T11:36:38-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "BBB Foods Justifies Its Premium With An Accelerating Pace Of Store Openings",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974041-bbb-foods-justifies-its-premium-with-an-accelerating-pace-of-store-openings?source=feed_all_articles",
+        "published": "2026-12-02T11:32:34-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Marvell: The Best Is Behind Us (Rating Downgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974042-marvell-the-best-is-behind-us-rating-downgrade?source=feed_all_articles",
+        "published": "2026-12-02T11:32:34-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Alcoa Corporation (AA) Presents at Citi Chemicals and Basic Materials Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974018-alcoa-corporation-aa-presents-at-citi-chemicals-and-basic-materials-conference-transcript?source=feed_all_articles",
+        "published": "2026-12-02T11:26:43-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Ardagh Metal Packaging S.A. (AMBP) Presents at Citi Chemicals and Basic Materials Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973994-ardagh-metal-packaging-s-a-ambp-presents-at-citi-chemicals-and-basic-materials-conference?source=feed_all_articles",
+        "published": "2026-12-02T11:26:37-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "VVR: Rising Rates Got You Down? Boost Your Income With Floating-Rate Loans",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974036-vvr-rising-rates-got-you-down-boost-your-income-with-floating-rate-loans?source=feed_all_articles",
+        "published": "2026-12-02T11:21:19-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Bachem Holding AG (BCHMY) Analyst/Investor Day Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973857-bachem-holding-ag-bchmy-analyst-investor-day-transcript?source=feed_all_articles",
+        "published": "2026-12-02T11:16:43-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Cracker Barrel Old Country Store, Inc. (CBRL) Q1 2027 Earnings Call Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974002-cracker-barrel-old-country-store-inc-cbrl-q1-2027-earnings-call-transcript?source=feed_all_articles",
+        "published": "2026-12-02T11:16:41-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Colgate-Palmolive Company (CL) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974014-colgate-palmolive-company-cl-presents-at-morgan-stanley-global-consumer-and-retail-conference?source=feed_all_articles",
+        "published": "2026-12-02T11:16:39-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974029-marvell-a-hypergrowth-stock-but-the-lumentum-merger-is-testing-my-conviction?source=feed_all_articles",
+        "published": "2026-12-02T11:11:50-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Aptiv PLC (APTV) Presents at UBS Global Industrials and Transportation Conference 2026 Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973996-aptiv-plc-aptv-presents-at-ubs-global-industrials-and-transportation-conference-2026?source=feed_all_articles",
+        "published": "2026-12-02T11:06:42-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Sell Palo Alto Networks: Take Profits And Avoid Even The Slightest Risk Concerns",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974025-sell-palo-alto-networks-take-profits-and-avoid-even-the-slightest-risk-concerns?source=feed_all_articles",
+        "published": "2026-12-02T11:00:39-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Jazz Pharmaceuticals plc (JAZZ) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973995-jazz-pharmaceuticals-plc-jazz-presents-at-piper-sandler-38th-annual-healthcare-conference?source=feed_all_articles",
+        "published": "2026-12-02T10:56:50-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Belden Inc. (BDC) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974020-belden-inc-bdc-presents-at-goldman-sachs-industrials-and-materials-conference-2026-transcript?source=feed_all_articles",
+        "published": "2026-12-02T10:56:45-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Top Gold And Silver Drill Intercepts For November",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974046-top-gold-silver-drill-intercepts-for-november?source=feed_all_articles",
+        "published": "2026-12-02T10:55:00-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Goodbye, Warren Buffett: Remembering An Icon",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974015-goodbye-warren-buffett-remembering-an-icon?source=feed_all_articles",
+        "published": "2026-12-02T10:52:56-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "ClearBridge Growth Portfolios Q3 2026 Commentary",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974055-clearbridge-growth-portfolios-q3-2026-commentary?source=feed_all_articles",
+        "published": "2026-12-02T10:50:00-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Best Buy Co., Inc. (BBY) Presents at Morgan Stanley Global Consumer & Retail Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4974043-best-buy-co-inc-bby-presents-at-morgan-stanley-global-consumer-and-retail-conference?source=feed_all_articles",
+        "published": "2026-12-02T10:46:43-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Teleflex Incorporated (TFX) Presents at Piper Sandler 38th Annual Healthcare Conference Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973990-teleflex-incorporated-tfx-presents-at-piper-sandler-38th-annual-healthcare-conference?source=feed_all_articles",
+        "published": "2026-12-02T10:46:39-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Rush Street Interactive: The Stock Decline Has Gone Too Far (Rating Upgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4973963-rush-street-interactive-stock-decline-gone-too-far-rating-upgrade?source=feed_all_articles",
+        "published": "2026-12-02T10:45:06-05:00"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 0.70%",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-070-5062159",
+        "published": "2026-12-02T17:00:34"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Sharkninja stock reaches all-time high at 250.85 USD",
+        "summary": "",
+        "link": "https://www.investing.com/news/company-news/sharkninja-stock-reaches-alltime-high-at-25085-usd-93CH-5062156",
+        "published": "2026-12-02T17:00:13"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 0.22%",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-022-5062153",
+        "published": "2026-12-02T17:00:05"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "The Coca-Cola Company at Morgan Stanley conference: balancing growth",
+        "summary": "",
+        "link": "https://www.investing.com/news/transcripts/the-cocacola-company-at-morgan-stanley-conference-balancing-growth-93CH-5062152",
+        "published": "2026-12-02T16:58:43"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/business-insider-to-cut-25-of-staff-as-ai-reshapes-web-traffic-5061749",
+        "published": "2026-12-02T16:55:08"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Macy’s shares fall despite forecast boost as cash-strapped holiday shoppers retreat",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/macys-raises-annual-comparable-sales-forecast-as-premium-banners-fuel-holiday-optimism-5061175",
+        "published": "2026-12-02T16:54:53"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Ford recalls 800,000 Bronco Sport, Escape SUVs after deaths linked to exhaust part leaks",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
+        "published": "2026-12-02T16:54:39"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "November inflation drop not a game changer for ECB, Kocher says",
+        "summary": "",
+        "link": "https://www.investing.com/news/economy-news/november-inflation-drop-not-a-game-changer-for-ecb-kocher-says-5060999",
+        "published": "2026-12-02T16:54:23"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/pepsico-beverage-headwinds-deepen-as-regal-switches-pouring-rights-to-coke-5062151",
+        "published": "2026-12-02T16:53:13"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "’Crazy’ Nvidia saga offers governance and national security lessons, finance leaders say",
+        "summary": "",
+        "link": "https://www.investing.com/news/stock-market-news/crazy-nvidia-saga-offers-governance-and-national-security-lessons-finance-leaders-say-5059950",
+        "published": "2026-12-02T16:50:09"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Cracker Barrel Old Country Store Beat Expectations, Raises Guidance In-line with Estimates",
+        "summary": "Cracker Barrel Old Country Store (CBRL) reported earnings of $0.60 per share on revenue of $826.97 million for the  fiscal first quarter ended October 2026.  The consensus estimate was for breakeven results on  revenue of $807.08 million. The Earnings Whisper number was $0.21 per share. The company beat expectations by 185.71% while revenue grew 3.74% on a year-over-year basis.<br /><br />The comp...",
+        "link": "https://www.earningswhispers.com/epsdetails/CBRL",
+        "published": "2026-12-02T12:15:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Sprinklr Missed Expectations, Guides Below Estimates",
+        "summary": "Sprinklr (CXM) reported earnings of $0.11 per share on revenue of $215.54 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.11 per share on  revenue of $215.47 million. The Earnings Whisper number was $0.12 per share. The company missed expectations by 8.33% while revenue fell 1.61% compared to the same quarter a year ago.<br /><br />The company  sai...",
+        "link": "https://www.earningswhispers.com/epsdetails/CXM",
+        "published": "2026-12-02T12:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Macy's Beat Expectations, Narrows Guidance",
+        "summary": "Macy's (M) reported a loss of $0.06 per share on revenue of $4.70 billion for the  fiscal third quarter ended October 2026.  The consensus estimate was a loss of $0.16 per share on  revenue of $4.71 billion. The Earnings Whisper number was a loss of $0.12 per share. The company beat expectations by 50.00% while revenue fell 4.34% compared to the same quarter a year ago.<br /><br />The company  sai...",
+        "link": "https://www.earningswhispers.com/epsdetails/M",
+        "published": "2026-12-02T11:55:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Signet Jewelers Limited Beat Expectations, Sees Revenue Below Estimates",
+        "summary": "Signet Jewelers Limited (SIG) reported earnings of $1.32 per share on revenue of $1.35 billion for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.84 per share on  revenue of $1.41 billion. The Earnings Whisper number was $0.96 per share. The company beat expectations by 37.50% while revenue fell 3.27% compared to the same quarter a year ago.<br /><br />The co...",
+        "link": "https://www.earningswhispers.com/epsdetails/SIG",
+        "published": "2026-12-02T11:50:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Bank of Montreal Missed Consensus Estimates",
+        "summary": "Bank of Montreal (BMO) reported earnings of $2.62 per share on  for the  fiscal fourth quarter ended October 2026.  The consensus earnings estimate was $2.66 per share. The company missed consensus estimates by 1.50%.<br /><br />Bank of Montreal is a financial services provider based in North America. It provides retail banking, wealth management and investment banking products & services.",
+        "link": "https://www.earningswhispers.com/epsdetails/BMO",
+        "published": "2026-12-02T11:00:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Donaldson Company Beat Expectations, Raises Earnings Guidance In-line with Estimates",
+        "summary": "Donaldson Company (DCI) reported earnings of $1.07 per share on revenue of $1.03 billion for the  fiscal first quarter ended October 2026.  The consensus earnings estimate was $0.97 per share on  revenue of $1.02 billion. The Earnings Whisper number was $0.95 per share. The company beat expectations by 12.63% while revenue grew 9.97% on a year-over-year basis.<br /><br />The company  said it now e...",
+        "link": "https://www.earningswhispers.com/epsdetails/DCI",
+        "published": "2026-12-02T11:00:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Trip.com Group Limited Beat Consensus Estimates",
+        "summary": "Trip.com Group Limited (TCOM) reported earnings of $1.17 per share on revenue of $2.87 billion for the  third quarter ended September 2026.  The consensus earnings estimate was $1.07 per share on  revenue of $2.81 billion. The company beat consensus estimates by 9.35% while revenue grew 11.32% on a year-over-year basis.<br /><br />Trip.com Group Limited  is a leading one-stop travel platform globa...",
+        "link": "https://www.earningswhispers.com/epsdetails/TCOM",
+        "published": "2026-12-01T22:00:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Ooma Reported In-line with Expectations, Guides Above Estimates",
+        "summary": "Ooma (OOMA) reported earnings of $0.36 per share on revenue of $86.12 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.34 per share on  revenue of $84.02 million. The Earnings Whisper number was $0.36 per share. The company reported in-line with expectations while revenue grew 27.35% on a year-over-year basis.<br /><br />The company  said it expects...",
+        "link": "https://www.earningswhispers.com/epsdetails/OOMA",
+        "published": "2026-12-01T21:15:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "nCino Missed Expectations, Sees Revenue Below Estimates",
+        "summary": "nCino (NCNO) reported earnings of $0.06 per share on revenue of $163.55 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.34 per share on  revenue of $162.40 million. The Earnings Whisper number was $0.41 per share. The company missed expectations by 85.37% while revenue grew 7.49% on a year-over-year basis.<br /><br />The company  said it expects fo...",
+        "link": "https://www.earningswhispers.com/epsdetails/NCNO",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Asana Missed Expectations, Guides In-line",
+        "summary": "Asana (ASAN) reported earnings of $0.09 per share on revenue of $219.26 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.08 per share on  revenue of $218.21 million. The Earnings Whisper number was $0.10 per share. The company missed expectations by 10.00% while revenue grew 9.07% on a year-over-year basis.<br /><br />The company  said it expects fo...",
+        "link": "https://www.earningswhispers.com/epsdetails/ASAN",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Cerence Missed Consensus Estimates, Sees Revenue Above Estimates",
+        "summary": "Cerence (CRNC) reported a loss of $0.15 per share on revenue of $62.91 million for the  fiscal fourth quarter ended September 2026.  The consensus earnings estimate was $0.03 per share on  revenue of $64.62 million. The company missed consensus estimates by 600.00% while revenue grew 3.75% on a year-over-year basis.<br /><br />The company  said it expects first quarter non-GAAP earnings of $0.00 t...",
+        "link": "https://www.earningswhispers.com/epsdetails/CRNC",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Box Beat Expectations, Sees Revenue Above Estimates",
+        "summary": "Box (BOX) reported earnings of $0.44 per share on revenue of $333.05 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.39 per share on  revenue of $329.15 million. The Earnings Whisper number was $0.40 per share. The company beat expectations by 10.00% while revenue grew 10.61% on a year-over-year basis.<br /><br />The company  said it expects fourth...",
+        "link": "https://www.earningswhispers.com/epsdetails/BOX",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "GitLab Missed Expectations, Sees Revenue Above Estimates",
+        "summary": "GitLab (GTLB) reported earnings of $0.24 per share on revenue of $293.61 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.20 per share on  revenue of $282.07 million. The Earnings Whisper number was $0.25 per share. The company missed expectations by 4.00%.<br /><br />The company  said it expects fourth quarter non-GAAP earnings of $0.19 to $0.20 pe...",
+        "link": "https://www.earningswhispers.com/epsdetails/GTLB",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Marvell Technology, Inc. Missed Expectations, Guides Above Estimates",
+        "summary": "Marvell Technology, Inc. (MRVL) reported earnings of $1.11 per share on revenue of $3.16 billion for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $1.10 per share on  revenue of $3.16 billion. The Earnings Whisper number was $1.14 per share. The company missed expectations by 2.63% while revenue grew 52.09% on a year-over-year basis.<br /><br />The company  sai...",
+        "link": "https://www.earningswhispers.com/epsdetails/MRVL",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Credo Technology Group Holding Missed Expectations, Sees Revenue Above Estimates",
+        "summary": "Credo Technology Group Holding (CRDO) reported earnings of $1.36 per share on revenue of $540.19 million for the  fiscal second quarter ended October 2026.  The consensus earnings estimate was $1.29 per share on  revenue of $530.04 million. The Earnings Whisper number was $1.39 per share. The company missed expectations by 2.16% while revenue grew 101.54% on a year-over-year basis.<br /><br />The ...",
+        "link": "https://www.earningswhispers.com/epsdetails/CRDO",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "MongoDB Missed Expectations, Guides Above Estimates",
+        "summary": "MongoDB (MDB) reported earnings of $1.68 per share on revenue of $781.70 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $1.60 per share on  revenue of $759.63 million. The Earnings Whisper number was $1.79 per share. The company missed expectations by 6.15% while revenue grew 24.41% on a year-over-year basis.<br /><br />The company  said it expects f...",
+        "link": "https://www.earningswhispers.com/epsdetails/MDB",
+        "published": "2026-12-01T21:05:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Okta Beat Expectations, Provides Mixed Guidance",
+        "summary": "Okta (OKTA) reported earnings of $1.04 per share on revenue of $834.00 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $0.93 per share on  revenue of $815.52 million. The Earnings Whisper number was $1.03 per share. The company beat expectations by 0.97% while revenue grew 12.40% on a year-over-year basis.<br /><br />The company  said it expects fourt...",
+        "link": "https://www.earningswhispers.com/epsdetails/OKTA",
+        "published": "2026-12-01T21:01:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "NetApp Beat Expectations, Raises Guidance",
+        "summary": "NetApp (NTAP) reported earnings of $2.84 per share on revenue of $2.30 billion for the  fiscal second quarter ended October 2026.  The consensus earnings estimate was $2.60 per share on  revenue of $2.12 billion. The Earnings Whisper number was $2.69 per share. The company beat expectations by 5.58% while revenue grew 34.90% on a year-over-year basis.<br /><br />The company  said it expects third ...",
+        "link": "https://www.earningswhispers.com/epsdetails/NTAP",
+        "published": "2026-12-01T21:01:00+00:00"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "HealthEquity Beat Expectations, Raises Guidance",
+        "summary": "HealthEquity (HQY) reported earnings of $1.28 per share on revenue of $350.16 million for the  fiscal third quarter ended October 2026.  The consensus earnings estimate was $1.16 per share on  revenue of $347.64 million. The Earnings Whisper number was $1.20 per share. The company beat expectations by 6.67% while revenue grew 8.69% on a year-over-year basis.<br /><br />The company  said it now exp...",
+        "link": "https://www.earningswhispers.com/epsdetails/HQY",
+        "published": "2026-12-01T21:01:00+00:00"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "AAPL",
+        "title": "[8-K] AAPL 공시 (2026-11-09)",
+        "summary": "AAPL의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-09"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "AAPL",
+        "title": "[10-K] AAPL 공시 (2026-11-03)",
+        "summary": "AAPL의 10-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K&dateb=&owner=include&count=5",
+        "published": "2026-11-03"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "MSFT",
+        "title": "[8-K] MSFT 공시 (2026-11-05)",
+        "summary": "MSFT의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-05"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "MSFT",
+        "title": "[8-K] MSFT 공시 (2026-11-04)",
+        "summary": "MSFT의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-04"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "GOOGL",
+        "title": "[8-K] GOOGL 공시 (2026-11-24)",
+        "summary": "GOOGL의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-24"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "GOOGL",
+        "title": "[8-K] GOOGL 공시 (2026-11-05)",
+        "summary": "GOOGL의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-05"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "NVDA",
+        "title": "[8-K] NVDA 공시 (2026-11-23)",
+        "summary": "NVDA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-23"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "NVDA",
+        "title": "[8-K] NVDA 공시 (2026-11-17)",
+        "summary": "NVDA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-17"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "NVDA",
+        "title": "[8-K] NVDA 공시 (2026-11-12)",
+        "summary": "NVDA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-12"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "META",
+        "title": "[8-K] META 공시 (2026-11-23)",
+        "summary": "META의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-23"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "META",
+        "title": "[8-K] META 공시 (2026-11-12)",
+        "summary": "META의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-12"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "META",
+        "title": "[8-K] META 공시 (2026-11-05)",
+        "summary": "META의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-11-05"
+      }
+    ],
+    "fear_greed": {
+      "score": 32.4,
+      "rating": "fear",
+      "description": "CNN Fear & Greed: 32/100 (fear)"
+    },
+    "stocktwits": {},
+    "tipranks": {},
+    "stats": {
+      "total_news": 174,
+      "rss_count": 127,
+      "yf_news_count": 35,
+      "sec_count": 12,
+      "reddit_count": 0
+    }
+  },
+  "analyses": {
+    "AAPL": {
+      "ticker": "AAPL",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.07%) 기반 기계적 추정",
+      "key_insight": "AAPL의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "AAPL: AI 분석 실패 — 수동 확인 필요",
+      "price": 350.95,
+      "change_pct": -0.07,
+      "market_cap": "$5.10T",
+      "pe_ratio": 39.38833,
+      "analyst_target": 347.35843,
+      "week_52_high": 360.83,
+      "week_52_low": 243.42,
+      "company_name": "Apple Inc.",
+      "analyzed_at": "2026-12-02T17:15:00.173801+00:00"
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.65%) 기반 기계적 추정",
+      "key_insight": "MSFT의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "MSFT: AI 분석 실패 — 수동 확인 필요",
+      "price": 472.36,
+      "change_pct": -0.65,
+      "market_cap": "$3.51T",
+      "pe_ratio": 24.655012,
+      "analyst_target": 636.17645,
+      "week_52_high": 559.15,
+      "week_52_low": 349.2,
+      "company_name": "Microsoft Corporation",
+      "analyzed_at": "2026-12-02T17:15:03.055925+00:00"
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-2.45%) 기반 기계적 추정",
+      "key_insight": "GOOGL의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "GOOGL: AI 분석 실패 — 수동 확인 필요",
+      "price": 292.63,
+      "change_pct": -2.45,
+      "market_cap": "$3.60T",
+      "pe_ratio": 15.28094,
+      "analyst_target": 394.33185,
+      "week_52_high": 408.61,
+      "week_52_low": 262.73,
+      "company_name": "Alphabet Inc.",
+      "analyzed_at": "2026-12-02T17:15:06.407124+00:00"
+    },
+    "AMZN": {
+      "ticker": "AMZN",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.19%) 기반 기계적 추정",
+      "key_insight": "AMZN의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "AMZN: AI 분석 실패 — 수동 확인 필요",
+      "price": 261.99,
+      "change_pct": -0.19,
+      "market_cap": "$2.83T",
+      "pe_ratio": 21.179466,
+      "analyst_target": 326.49863,
+      "week_52_high": 287.2,
+      "week_52_low": 196.0,
+      "company_name": "Amazon.com, Inc.",
+      "analyzed_at": "2026-12-02T17:15:09.360287+00:00"
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-3.08%) 기반 기계적 추정",
+      "key_insight": "NVDA의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "NVDA: AI 분석 실패 — 수동 확인 필요",
+      "price": 151.605,
+      "change_pct": -3.08,
+      "market_cap": "$3.66T",
+      "pe_ratio": 15.858262,
+      "analyst_target": 239.10759,
+      "week_52_high": 243.37,
+      "week_52_low": 124.5,
+      "company_name": "NVIDIA Corporation",
+      "analyzed_at": "2026-12-02T17:15:11.779994+00:00"
+    },
+    "META": {
+      "ticker": "META",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.55%) 기반 기계적 추정",
+      "key_insight": "META의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "META: AI 분석 실패 — 수동 확인 필요",
+      "price": 644.42,
+      "change_pct": -0.55,
+      "market_cap": "$1.65T",
+      "pe_ratio": 21.26097,
+      "analyst_target": 844.2607,
+      "week_52_high": 779.82,
+      "week_52_low": 520.26,
+      "company_name": "Meta Platforms, Inc.",
+      "analyzed_at": "2026-12-02T17:15:14.736086+00:00"
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.51%) 기반 기계적 추정",
+      "key_insight": "TSLA의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "TSLA: AI 분석 실패 — 수동 확인 필요",
+      "price": 422.3,
+      "change_pct": -0.51,
+      "market_cap": "$1.67T",
+      "pe_ratio": 464.02197,
+      "analyst_target": 421.97684,
+      "week_52_high": 498.83,
+      "week_52_low": 297.38,
+      "company_name": "Tesla, Inc.",
+      "analyzed_at": "2026-12-02T17:15:17.552440+00:00"
+    },
+    "market_summary": {
+      "market_summary": "시장 전체 AI 분석 불가.",
+      "top_mover": "N/A",
+      "top_mover_reason": "N/A",
+      "market_mood": "혼조",
+      "today_strategy": "충분한 데이터 확인 후 투자 결정을 권장합니다."
+    },
+    "daily_insights": {
+      "Topic_Title": "AI 분석 실패",
+      "Full_Summary": "OpenAI API 호출에 실패했습니다.",
+      "Related_M7_Ticker": "N/A",
+      "Verified_Sources": [],
+      "AI_Impact_Score": 5,
+      "AI_Impact_Reason": "에러 발생"
+    },
+    "fear_greed": {
+      "score": 32.4,
+      "rating": "fear",
+      "description": "CNN Fear & Greed: 32/100 (fear)"
+    },
+    "analyzed_at": "2026-12-02T17:15:21.534352+00:00"
+  }
+}
