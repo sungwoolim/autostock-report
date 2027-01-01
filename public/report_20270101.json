@@ -1,0 +1,1260 @@
+{
+  "collected": {
+    "collected_at": "2027-01-01T02:26:35.809561+00:00",
+    "stock_data": {
+      "AAPL": {
+        "ticker": "AAPL",
+        "price": 337.33,
+        "prev_close": 339.98,
+        "change_pct": -0.78,
+        "market_cap_raw": 4902140510208.0,
+        "market_cap": "$4.90T",
+        "pe_ratio": 37.564587,
+        "forward_pe": 31.905031,
+        "revenue": 478833999872.0,
+        "eps": 8.98,
+        "week_52_high": 360.83,
+        "week_52_low": 243.42,
+        "analyst_target": 350.33212,
+        "recommendation": "buy",
+        "sector": "Technology",
+        "company_name": "Apple Inc.",
+        "collected_at": "2027-01-01T02:26:18.495606+00:00"
+      },
+      "MSFT": {
+        "ticker": "MSFT",
+        "price": 457.31,
+        "prev_close": 462.17,
+        "change_pct": -1.05,
+        "market_cap_raw": 3396072898560.0,
+        "market_cap": "$3.40T",
+        "pe_ratio": 23.867954,
+        "forward_pe": 18.875416,
+        "revenue": 346444988416.0,
+        "eps": 19.16,
+        "week_52_high": 559.15,
+        "week_52_low": 349.2,
+        "analyst_target": 635.32465,
+        "recommendation": "strong_buy",
+        "sector": "Technology",
+        "company_name": "Microsoft Corporation",
+        "collected_at": "2027-01-01T02:26:19.096567+00:00"
+      },
+      "GOOGL": {
+        "ticker": "GOOGL",
+        "price": 281.25,
+        "prev_close": 282.05,
+        "change_pct": -0.28,
+        "market_cap_raw": 3457687486464.0,
+        "market_cap": "$3.46T",
+        "pe_ratio": 14.686685,
+        "forward_pe": 18.184593,
+        "revenue": 471097999360.0,
+        "eps": 19.15,
+        "week_52_high": 408.61,
+        "week_52_low": 259.0,
+        "analyst_target": 393.43787,
+        "recommendation": "strong_buy",
+        "sector": "Communication Services",
+        "company_name": "Alphabet Inc.",
+        "collected_at": "2027-01-01T02:26:19.706354+00:00"
+      },
+      "AMZN": {
+        "ticker": "AMZN",
+        "price": 270.02,
+        "prev_close": 271.84,
+        "change_pct": -0.67,
+        "market_cap_raw": 2919763279872.0,
+        "market_cap": "$2.92T",
+        "pe_ratio": 21.828617,
+        "forward_pe": 24.701431,
+        "revenue": 797455024128.0,
+        "eps": 12.37,
+        "week_52_high": 287.2,
+        "week_52_low": 196.0,
+        "analyst_target": 327.2036,
+        "recommendation": "strong_buy",
+        "sector": "Consumer Cyclical",
+        "company_name": "Amazon.com, Inc.",
+        "collected_at": "2027-01-01T02:26:20.295346+00:00"
+      },
+      "NVDA": {
+        "ticker": "NVDA",
+        "price": 134.85,
+        "prev_close": 136.67,
+        "change_pct": -1.33,
+        "market_cap_raw": 3236400201728.0,
+        "market_cap": "$3.24T",
+        "pe_ratio": 14.484426,
+        "forward_pe": 8.10366,
+        "revenue": 361808003072.0,
+        "eps": 9.31,
+        "week_52_high": 243.37,
+        "week_52_low": 118.25,
+        "analyst_target": 231.90237,
+        "recommendation": "buy",
+        "sector": "Technology",
+        "company_name": "NVIDIA Corporation",
+        "collected_at": "2027-01-01T02:26:20.906572+00:00"
+      },
+      "META": {
+        "ticker": "META",
+        "price": 703.13,
+        "prev_close": 705.19,
+        "change_pct": -0.29,
+        "market_cap_raw": 1797369888768.0,
+        "market_cap": "$1.80T",
+        "pe_ratio": 23.989424,
+        "forward_pe": 19.774527,
+        "revenue": 241605001216.0,
+        "eps": 29.31,
+        "week_52_high": 779.82,
+        "week_52_low": 520.26,
+        "analyst_target": 840.88336,
+        "recommendation": "strong_buy",
+        "sector": "Communication Services",
+        "company_name": "Meta Platforms, Inc.",
+        "collected_at": "2027-01-01T02:26:21.566107+00:00"
+      },
+      "TSLA": {
+        "ticker": "TSLA",
+        "price": 389.99,
+        "prev_close": 387.54,
+        "change_pct": 0.63,
+        "market_cap_raw": 1541536088064.0,
+        "market_cap": "$1.54T",
+        "pe_ratio": 428.56042,
+        "forward_pe": 180.52501,
+        "revenue": 103569997824.0,
+        "eps": 0.91,
+        "week_52_high": 458.34,
+        "week_52_low": 297.38,
+        "analyst_target": 407.37326,
+        "recommendation": "buy",
+        "sector": "Consumer Cyclical",
+        "company_name": "Tesla, Inc.",
+        "collected_at": "2027-01-01T02:26:22.150984+00:00"
+      }
+    },
+    "news": [
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AAPL)",
+        "ticker": "AAPL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (MSFT)",
+        "ticker": "MSFT",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (GOOGL)",
+        "ticker": "GOOGL",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (AMZN)",
+        "ticker": "AMZN",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (NVDA)",
+        "ticker": "NVDA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (META)",
+        "ticker": "META",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "Yahoo Finance (TSLA)",
+        "ticker": "TSLA",
+        "title": "",
+        "summary": "",
+        "link": "",
+        "published": "",
+        "category": "data"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "What to know before giving personal AI agents access to your data or money",
+        "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+        "link": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+        "published": "2026-12-31T17:00:01+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+        "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+        "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+        "published": "2026-12-31T17:37:44+00:00"
+      },
+      {
+        "source": "CNBC Technology",
+        "category": "breaking",
+        "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+        "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+        "published": "2026-12-31T03:26:20+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Joe Gatto and Syntilay Launch 3D-Printed Shoe",
+        "summary": "Custom shoe company Syntilay teaming up with comedian Joe Gatto to launch a 3D-printed collection inspired by his rescue dog. Bloomberg’s Romaine Bostick sits down with CEO Ben Weiss and Joe Gatto to discuss the how the shoe line came to be and how they plan to stand out from the other brands. (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/joe-gatto-and-syntilay-launch-3d-printed-shoe-video",
+        "published": "2026-12-31T21:54:27+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+        "summary": "Virginia Governor Abigail Spanberger declared an emergency after cyberattacks on the state’s social services and wildlife agencies, joining four other states that made similar moves earlier this month.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+        "published": "2026-12-31T21:43:25+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+        "summary": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, leaving demand well ahead of supply. (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+        "published": "2026-12-31T21:13:22+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+        "summary": "Here are five predictions for what to expect in 2027",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+        "published": "2026-12-31T21:00:01+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Gary Gensler on IPO Market Outlook for 2027",
+        "summary": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea’s SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He spe...",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+        "published": "2026-12-31T20:50:47+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers",
+        "summary": "On this episode of Stock Movers:  - Tesla (TSLA) shares are headed for their first yearly decline since 2022 as investor excitement fizzles over its artificial intelligence products and scuppered SpaceX merger. Shares of the electric-vehicle maker have tumbled some 14% this year, putting Tesla on track for only its third annual decline since its 2010 initial public offering.  - Micron (MU) is drop...",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video",
+        "published": "2026-12-31T15:47:37+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
+        "summary": "Dan Ives, senior managing director at Yorkville Ives & Co., offers his tech market outlook for 2027, including capex and earnings expectations, the state of Jensen Huang and Nvidia, and the one area where investors need to be “very, very careful.” (Source: Bloomberg)",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video",
+        "published": "2026-12-31T14:53:56+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+        "summary": "Xcel Energy signed a 20-year deal with an unidentified hyperscaler to provide electricity to a data center, with a capital investment of about $8 billion.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+        "published": "2026-12-31T13:49:48+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+        "summary": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+        "published": "2026-12-31T12:02:01+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk",
+        "summary": "Africa’s largest bulk-water supplier identified cyberattacks as its leading strategic risk, ranking the threat higher than non-paying customers.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/top-africa-water-firm-sees-cyber-attacks-as-biggest-risk",
+        "published": "2026-12-31T09:57:35+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+        "summary": "For nearly half a century, Lou Crandall has published an enormously influential weekly newsletter called the Money Market Observer. In other words, for as long as modern money markets have existed, Crandall has been one of their most perceptive observers. Crandall, chief economist at Wrightson ICAP, is about to retire, and today's episode is a sort of exit interview with the legendary analyst, and...",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video",
+        "published": "2026-12-31T09:17:07+00:00"
+      },
+      {
+        "source": "Bloomberg Technology",
+        "category": "breaking",
+        "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+        "summary": "Singapore’s healthcare sector is “a key area of attack” for hackers among rising local cyber incidents, Minister for Health Ong Ye Kung said in a post on Facebook. The attackers used artificial intelligence tools to carry out faster and more powerful attacks, which may cause some personal information to be leaked online, he said.",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+        "published": "2026-12-31T05:45:39+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "The government squeezes in one more startup stake before 2027",
+        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+        "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "published": "2027-01-01T00:27:13+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "published": "2026-12-31T19:27:58+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "published": "2026-12-31T18:30:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+        "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+        "published": "2026-12-31T18:13:23+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+        "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+        "published": "2026-12-31T16:10:00+00:00"
+      },
+      {
+        "source": "TechCrunch",
+        "category": "industry",
+        "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+        "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+        "published": "2026-12-31T16:00:00+00:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#823...",
+        "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "published": "2026-12-31T14:24:54-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "2026: a year in art on The Verge",
+        "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]",
+        "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+        "published": "2026-12-31T08:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "2026’s biggest power play",
+        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "published": "2026-12-31T07:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "category": "industry",
+        "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+        "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand [&#8230;]",
+        "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+        "published": "2026-12-31T07:00:00-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "PodcastOne, Inc. (PODC) Discusses B2B Expansion, Debt Reduction and Strategic Initiatives Prepared Remarks Transcript",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981375-podcastone-inc-podc-discusses-b2b-expansion-debt-reduction-and-strategic-initiatives-prepared?source=feed_all_articles",
+        "published": "2026-12-31T19:48:19-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Alliance Laundry Holdings Is Growing Nicely, But Not Enough To Justify An Upgrade",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981396-alliance-laundry-holdings-is-growing-nicely-but-not-enough-to-justify-an-upgrade?source=feed_all_articles",
+        "published": "2026-12-31T19:25:45-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Tilray Brands Hasn't Earned An Upgrade Yet",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981395-tilray-brands-hasnt-earned-an-upgrade-yet?source=feed_all_articles",
+        "published": "2026-12-31T19:19:13-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "General Motors Strengthens New Identity As Formerly Metal Bending High Tech Stock",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981394-general-motors-strengthens-new-identity-as-formerly-metal-bending-high-tech-stock?source=feed_all_articles",
+        "published": "2026-12-31T19:11:18-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Genuine Parts: The Dividend Reset Changes Things, I'm Cutting My Price Target",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981390-genuine-parts-the-dividend-reset-changes-things-im-cutting-my-price-target?source=feed_all_articles",
+        "published": "2026-12-31T18:02:14-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981389-the-pnc-financial-services-group-has-finally-grown-into-its-valuation-upgrade?source=feed_all_articles",
+        "published": "2026-12-31T17:47:31-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Graham Holdings Needs A Divorce",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981387-graham-holdings-needs-a-divorce?source=feed_all_articles",
+        "published": "2026-12-31T17:21:54-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Kering: The De Meo Backlash Puts Gucci's Top-Client Strategy To The Test",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981385-kering-the-de-meo-backlash-puts-guccis-top-client-strategy-to-the-test?source=feed_all_articles",
+        "published": "2026-12-31T17:12:42-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Onto Innovation: Packaging Surge Could Fuel Another Big Year",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981384-onto-innovation-packaging-surge-could-fuel-another-big-year?source=feed_all_articles",
+        "published": "2026-12-31T16:50:23-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Rigetti: Why I'm Still Not Buying",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981383-rigetti-why-im-still-not-buying?source=feed_all_articles",
+        "published": "2026-12-31T16:26:09-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "The Cybersecurity Rally Can Go A Lot Further In 2027",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981382-the-cybersecurity-rally-can-go-a-lot-further-in-2027?source=feed_all_articles",
+        "published": "2026-12-31T16:15:27-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Columbia Banking System: A 5.9% Forward Yield Keeps The Stock As A Strong Buy",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981381-columbia-banking-system-a-5-9-percent-forward-yield-keeps-the-stock-as-a-strong-buy?source=feed_all_articles",
+        "published": "2026-12-31T16:09:44-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Unit Corporation: I Am Very Unsatisfied With Their Communication (Downgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981380-unit-corporation-i-am-very-unsatisfied-with-their-communication-downgrade?source=feed_all_articles",
+        "published": "2026-12-31T16:03:18-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Where's Santa? Why Stocks Stumbled To End 2026 And What's Next In 2027",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981369-wheres-santa-why-stocks-stumbled-to-end-2026-and-whats-next-in-2027?source=feed_all_articles",
+        "published": "2026-12-31T16:00:22-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Why Intuit Is A Buy For Dividend Growth Investors",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981379-why-intuit-is-a-buy-for-dividend-growth-investors?source=feed_all_articles",
+        "published": "2026-12-31T15:48:21-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "United Bankshares: A Regional Bank Growing In The Southeast U.S. As Margins Improve",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981378-united-bankshares-a-regional-bank-growing-in-the-southeast-us-as-margins-improve?source=feed_all_articles",
+        "published": "2026-12-31T15:33:22-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Pangaea Logistics: Higher Freight Rates May No Longer Be Enough",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981377-pangaea-logistics-higher-freight-rates-may-no-longer-be-enough?source=feed_all_articles",
+        "published": "2026-12-31T15:30:45-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "LITP: A Primer On This High-Risk Lithium Miners Basket",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981376-litp-primer-on-high-risk-lithium-miners-basket?source=feed_all_articles",
+        "published": "2026-12-31T15:28:28-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "American Water Works: Solid Rate Base Growth, Valuation Limits Upside (Rating Downgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981374-american-water-works-solid-rate-base-growth-valuation-limits-upside-downgrade?source=feed_all_articles",
+        "published": "2026-12-31T15:12:40-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "AbbVie: Why I Believe Pharma Is A Rock-Solid Bet For 2027",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981373-abbvie-why-i-believe-pharma-is-a-rock-solid-bet-for-2027?source=feed_all_articles",
+        "published": "2026-12-31T14:58:33-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Delta Air Lines: This Is Not Your Father's Airline Stock",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981338-delta-air-lines-this-is-not-your-fathers-airline-stock?source=feed_all_articles",
+        "published": "2026-12-31T14:45:00-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade?source=feed_all_articles",
+        "published": "2026-12-31T14:41:40-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Meta: Too Much CapEx, Too Little Monetization (Downgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981371-meta-too-much-capex-too-little-monetization-downgrade?source=feed_all_articles",
+        "published": "2026-12-31T14:20:06-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Nike: Being 'More Inclusive' Damaged The Brand",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981370-nike-being-more-inclusive-damaged-the-brand?source=feed_all_articles",
+        "published": "2026-12-31T14:19:39-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Home Depot: Paying Up For Returns That Have Halved",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981368-home-depot-paying-up-for-returns-that-have-halved?source=feed_all_articles",
+        "published": "2026-12-31T14:10:47-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Evergy: Data Centers Turned A Sleepy Utility Into A Growth Story",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981367-evergy-data-centers-turned-a-sleepy-utility-into-a-growth-story?source=feed_all_articles",
+        "published": "2026-12-31T14:00:04-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Prudential Financial: Now Is Still Not The Time To Buy",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981329-prudential-financial-now-is-still-not-the-time-to-buy?source=feed_all_articles",
+        "published": "2026-12-31T14:00:00-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "American Express: One Of The Best Times Ever To Buy (Rating Upgrade)",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981366-american-express-one-of-the-best-times-ever-to-buy-rating-upgrade?source=feed_all_articles",
+        "published": "2026-12-31T13:52:14-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Prepare For New Lows",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981364-prepare-for-new-lows?source=feed_all_articles",
+        "published": "2026-12-31T13:45:10-05:00"
+      },
+      {
+        "source": "Seeking Alpha",
+        "category": "analysis",
+        "title": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook",
+        "summary": "",
+        "link": "https://seekingalpha.com/article/4981363-why-more-fed-rate-hikes-dont-derail-my-bullish-2027-outlook?source=feed_all_articles",
+        "published": "2026-12-31T13:40:07-05:00"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
+        "summary": "",
+        "link": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+        "published": "2027-01-01T01:17:43"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+        "summary": "",
+        "link": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+        "published": "2027-01-01T01:15:59"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
+        "summary": "",
+        "link": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
+        "published": "2027-01-01T01:08:35"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "South Korea exports post best year in more than half a century on AI boom",
+        "summary": "",
+        "link": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+        "published": "2027-01-01T01:06:21"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "US stocks stumble to end 2026, down for fourth straight day",
+        "summary": "",
+        "link": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+        "published": "2027-01-01T00:48:24"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
+        "summary": "",
+        "link": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+        "published": "2027-01-01T00:45:51"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "US raises tariff on Canadian autos, intensifying trade war",
+        "summary": "",
+        "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+        "published": "2027-01-01T00:36:20"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "South Korea trade surplus hits record high in Dec on strong exports",
+        "summary": "",
+        "link": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
+        "published": "2027-01-01T00:09:49"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+        "summary": "",
+        "link": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
+        "published": "2027-01-01T00:06:22"
+      },
+      {
+        "source": "Investing.com News",
+        "category": "analysis",
+        "title": "MedX Health proposes C$6.35M convertible note private placement",
+        "summary": "",
+        "link": "https://www.investing.com/news/company-news/medx-health-proposes-c635m-convertible-note-private-placement-93CH-5109579",
+        "published": "2027-01-01T00:04:40"
+      },
+      {
+        "source": "Earnings Whispers",
+        "category": "data",
+        "title": "Taylor Devices Missed Consensus Estimates",
+        "summary": "Taylor Devices (TAYD) reported earnings of $0.20 per share on revenue of $9.44 million for the fiscal second quarter ended November 2026.  The consensus earnings estimate was $0.88 per share on  revenue of $13.00 million. The company missed consensus estimates by 77.27% while revenue fell 18.65% compared to the same quarter a year ago.<br /><br /> TAYLOR DEVICES INC. designs, develops, manufacture...",
+        "link": "https://www.earningswhispers.com/epsdetails/TAYD",
+        "published": "2026-12-31T13:17:00+00:00"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "MSFT",
+        "title": "[8-K] MSFT 공시 (2026-12-09)",
+        "summary": "MSFT의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-09"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "GOOGL",
+        "title": "[8-K] GOOGL 공시 (2026-12-29)",
+        "summary": "GOOGL의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-29"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "AMZN",
+        "title": "[8-K] AMZN 공시 (2026-12-04)",
+        "summary": "AMZN의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-04"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "NVDA",
+        "title": "[8-K] NVDA 공시 (2026-12-09)",
+        "summary": "NVDA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-09"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "META",
+        "title": "[8-K] META 공시 (2026-12-08)",
+        "summary": "META의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-08"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "TSLA",
+        "title": "[8-K] TSLA 공시 (2026-12-07)",
+        "summary": "TSLA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-07"
+      },
+      {
+        "source": "SEC EDGAR",
+        "category": "disclosure",
+        "ticker": "TSLA",
+        "title": "[8-K] TSLA 공시 (2026-12-04)",
+        "summary": "TSLA의 8-K 공시가 SEC에 제출되었습니다.",
+        "link": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=8-K&dateb=&owner=include&count=5",
+        "published": "2026-12-04"
+      }
+    ],
+    "fear_greed": {
+      "score": 40.8,
+      "rating": "fear",
+      "description": "CNN Fear & Greed: 41/100 (fear)"
+    },
+    "stocktwits": {},
+    "tipranks": {},
+    "stats": {
+      "total_news": 108,
+      "rss_count": 66,
+      "yf_news_count": 35,
+      "sec_count": 7,
+      "reddit_count": 0
+    }
+  },
+  "analyses": {
+    "AAPL": {
+      "ticker": "AAPL",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.78%) 기반 기계적 추정",
+      "key_insight": "AAPL의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "AAPL: AI 분석 실패 — 수동 확인 필요",
+      "price": 337.33,
+      "change_pct": -0.78,
+      "market_cap": "$4.90T",
+      "pe_ratio": 37.564587,
+      "analyst_target": 350.33212,
+      "week_52_high": 360.83,
+      "week_52_low": 243.42,
+      "company_name": "Apple Inc.",
+      "analyzed_at": "2027-01-01T02:26:39.200663+00:00"
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-1.05%) 기반 기계적 추정",
+      "key_insight": "MSFT의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "MSFT: AI 분석 실패 — 수동 확인 필요",
+      "price": 457.31,
+      "change_pct": -1.05,
+      "market_cap": "$3.40T",
+      "pe_ratio": 23.867954,
+      "analyst_target": 635.32465,
+      "week_52_high": 559.15,
+      "week_52_low": 349.2,
+      "company_name": "Microsoft Corporation",
+      "analyzed_at": "2027-01-01T02:26:41.644659+00:00"
+    },
+    "GOOGL": {
+      "ticker": "GOOGL",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.28%) 기반 기계적 추정",
+      "key_insight": "GOOGL의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "GOOGL: AI 분석 실패 — 수동 확인 필요",
+      "price": 281.25,
+      "change_pct": -0.28,
+      "market_cap": "$3.46T",
+      "pe_ratio": 14.686685,
+      "analyst_target": 393.43787,
+      "week_52_high": 408.61,
+      "week_52_low": 259.0,
+      "company_name": "Alphabet Inc.",
+      "analyzed_at": "2027-01-01T02:26:45.134725+00:00"
+    },
+    "AMZN": {
+      "ticker": "AMZN",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.67%) 기반 기계적 추정",
+      "key_insight": "AMZN의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "AMZN: AI 분석 실패 — 수동 확인 필요",
+      "price": 270.02,
+      "change_pct": -0.67,
+      "market_cap": "$2.92T",
+      "pe_ratio": 21.828617,
+      "analyst_target": 327.2036,
+      "week_52_high": 287.2,
+      "week_52_low": 196.0,
+      "company_name": "Amazon.com, Inc.",
+      "analyzed_at": "2027-01-01T02:26:47.662307+00:00"
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-1.33%) 기반 기계적 추정",
+      "key_insight": "NVDA의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "NVDA: AI 분석 실패 — 수동 확인 필요",
+      "price": 134.85,
+      "change_pct": -1.33,
+      "market_cap": "$3.24T",
+      "pe_ratio": 14.484426,
+      "analyst_target": 231.90237,
+      "week_52_high": 243.37,
+      "week_52_low": 118.25,
+      "company_name": "NVIDIA Corporation",
+      "analyzed_at": "2027-01-01T02:26:50.236389+00:00"
+    },
+    "META": {
+      "ticker": "META",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 4,
+      "sentiment_reason": "주가 등락률(-0.29%) 기반 기계적 추정",
+      "key_insight": "META의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "META: AI 분석 실패 — 수동 확인 필요",
+      "price": 703.13,
+      "change_pct": -0.29,
+      "market_cap": "$1.80T",
+      "pe_ratio": 23.989424,
+      "analyst_target": 840.88336,
+      "week_52_high": 779.82,
+      "week_52_low": 520.26,
+      "company_name": "Meta Platforms, Inc.",
+      "analyzed_at": "2027-01-01T02:26:52.636732+00:00"
+    },
+    "TSLA": {
+      "ticker": "TSLA",
+      "fact_check": "AI 분석 불가 — OpenAI API 호출 실패 또는 API 키 미설정.",
+      "sentiment_score": 6,
+      "sentiment_reason": "주가 등락률(+0.63%) 기반 기계적 추정",
+      "key_insight": "TSLA의 AI 분석을 완료하지 못했습니다. OPENAI_API_KEY를 .env 파일에 설정해주세요.",
+      "recommendation": "관망",
+      "recommendation_reason": "AI 분석 데이터 없음",
+      "risk_factors": [
+        "AI 분석 불가로 리스크 평가 불가"
+      ],
+      "catalysts": [
+        "데이터 수집 후 재분석 필요"
+      ],
+      "summary_one_line": "TSLA: AI 분석 실패 — 수동 확인 필요",
+      "price": 389.99,
+      "change_pct": 0.63,
+      "market_cap": "$1.54T",
+      "pe_ratio": 428.56042,
+      "analyst_target": 407.37326,
+      "week_52_high": 458.34,
+      "week_52_low": 297.38,
+      "company_name": "Tesla, Inc.",
+      "analyzed_at": "2027-01-01T02:26:55.571551+00:00"
+    },
+    "market_summary": {
+      "market_summary": "시장 전체 AI 분석 불가.",
+      "top_mover": "N/A",
+      "top_mover_reason": "N/A",
+      "market_mood": "혼조",
+      "today_strategy": "충분한 데이터 확인 후 투자 결정을 권장합니다."
+    },
+    "daily_insights": {
+      "Topic_Title": "AI 분석 실패",
+      "Full_Summary": "OpenAI API 호출에 실패했습니다.",
+      "Related_M7_Ticker": "N/A",
+      "Verified_Sources": [],
+      "AI_Impact_Score": 5,
+      "AI_Impact_Reason": "에러 발생"
+    },
+    "fear_greed": {
+      "score": 40.8,
+      "rating": "fear",
+      "description": "CNN Fear & Greed: 41/100 (fear)"
+    },
+    "analyzed_at": "2027-01-01T02:26:59.409546+00:00"
+  }
+}
